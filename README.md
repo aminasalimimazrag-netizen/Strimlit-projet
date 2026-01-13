@@ -6,3 +6,4 @@ My first strqmlit projet
 ##
 Istqll python and streamlit on your laptop
 -- git status, git add, dit comit -m 'comentario', git push origin main (son las fromulas que vamos a utlizar estos días)
+
